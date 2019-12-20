@@ -1,0 +1,1 @@
+Just mention de bot with @CoscuBot and in - about 10 minutes - it will reply with some random quotes of the streamer'Coscu' 
